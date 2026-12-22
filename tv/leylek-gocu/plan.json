@@ -1,0 +1,218 @@
+{
+ "sahneler": [
+  {
+   "tip": "stok",
+   "kanca": "A river of *storks*",
+   "kanca_ust": 320,
+   "pixabay_id": "https://pixabay.com/videos/bird-stork-flock-flight-rice-field-42088/",
+   "bas": 0.15,
+   "son": 8.228,
+   "klip_id": "stok0",
+   "klip_kare": 257
+  },
+  {
+   "tip": "harita",
+   "etiket": "Bosphorus · İstanbul Boğazı",
+   "sayi": 340000,
+   "son_ek": "+",
+   "birim": "white storks",
+   "sayi_kelime": "three hundred and forty thousand",
+   "pinler": [
+    {
+     "ad": "İstanbul",
+     "alt": "Boğaz",
+     "lon": 29.05,
+     "lat": 41.1,
+     "renk": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "dx": -110,
+     "dy": -10
+    }
+   ],
+   "bas": 8.228,
+   "son": 15.62,
+   "sayi_bas": 0.575,
+   "sayi_sure": 1.5
+  },
+  {
+   "tip": "stok",
+   "etiket": "White stork · Beyaz leylek",
+   "terim": "thermals · termal akımlar",
+   "pixabay_id": "https://pixabay.com/videos/stork-white-stork-bird-flight-85715/",
+   "bas": 15.62,
+   "son": 26.897,
+   "klip_id": "stok2",
+   "klip_kare": 173
+  },
+  {
+   "tip": "harita",
+   "etiket": "Mediterranean · Akdeniz",
+   "terim": "detour · dolambaçlı yol",
+   "pinler": [
+    {
+     "ad": "İstanbul",
+     "alt": "Boğaz",
+     "lon": 29.05,
+     "lat": 41.1,
+     "renk": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "dx": -110,
+     "dy": -10
+    },
+    {
+     "ad": "Belen",
+     "alt": "Hatay",
+     "lon": 36.2,
+     "lat": 36.49,
+     "renk": [
+      1.0,
+      0.85,
+      0.3
+     ],
+     "dx": 20,
+     "dy": 10
+    }
+   ],
+   "bas": 26.897,
+   "son": 36.023
+  },
+  {
+   "tip": "klip",
+   "en_carpici": true,
+   "etiket": "Belen Pass · Belen Geçidi",
+   "terim": "bottleneck · dar boğaz",
+   "klip": "Cinematic aerial shot flying alongside a huge flock of white storks gliding over a green mountain pass in southern Türkiye, the sea glittering in the distance on one side, hundreds of birds spread across the sky with wings still, golden morning light, one continuous camera move, realistic",
+   "bas": 36.023,
+   "son": 47.521,
+   "temsili": true,
+   "klip_id": "8bb46a45fd2cc853",
+   "klip_kare": 240
+  },
+  {
+   "tip": "stok",
+   "kanca": "Surfing on *invisible air*",
+   "kanca_ust": 330,
+   "pixabay_id": "https://pixabay.com/videos/stork-white-stork-bird-wildlife-135786/",
+   "bas": 47.521,
+   "son": 57.021,
+   "klip_id": "stok5",
+   "klip_kare": 300
+  },
+  {
+   "tip": "kapanis",
+   "yazi": "Daha fazlası için takip et",
+   "tus": "Takip et",
+   "sure": 2.4,
+   "bas": 57.021,
+   "son": 59.421
+  }
+ ],
+ "altyazi": [
+  {
+   "bas": 0.2,
+   "son": 3.371,
+   "metin": "Her sonbahar İstanbul'un üzerinden bir"
+  },
+  {
+   "bas": 3.251,
+   "son": 6.663,
+   "metin": "leylek nehri akıyor. Ve neredeyse hiçbiri"
+  },
+  {
+   "bas": 6.543,
+   "son": 7.948,
+   "metin": "kanat çırpmıyor."
+  },
+  {
+   "bas": 8.278,
+   "son": 12.221,
+   "metin": "Üç yüz kırk binden fazla beyaz leylek,"
+  },
+  {
+   "bas": 12.101,
+   "son": 15.34,
+   "metin": "Afrika yolunda Boğaz'ı geçiyor."
+  },
+  {
+   "bas": 15.67,
+   "son": 18.894,
+   "metin": "Leylekler ağır kuşlar. Binlerce kilometre"
+  },
+  {
+   "bas": 18.774,
+   "son": 21.999,
+   "metin": "kanat çırpmak onları tüketirdi. Bu yüzden"
+  },
+  {
+   "bas": 21.879,
+   "son": 24.876,
+   "metin": "termallere biniyorlar: yerden yükselen"
+  },
+  {
+   "bas": 24.756,
+   "son": 26.617,
+   "metin": "sıcak hava sütunlarına."
+  },
+  {
+   "bas": 26.947,
+   "son": 30.056,
+   "metin": "Ama termaller denizin üzerinde oluşmuyor."
+  },
+  {
+   "bas": 29.936,
+   "son": 32.681,
+   "metin": "Bu yüzden leylekler Akdeniz'i geçmek"
+  },
+  {
+   "bas": 32.561,
+   "son": 35.743,
+   "metin": "yerine onun etrafından, karadan dolaşıyor."
+  },
+  {
+   "bas": 36.073,
+   "son": 38.917,
+   "metin": "İşte bu yüzden doğu rotasının tamamı"
+  },
+  {
+   "bas": 38.797,
+   "son": 41.868,
+   "metin": "Türkiye'den geçiyor: Boğaz'dan giriyor,"
+  },
+  {
+   "bas": 41.748,
+   "son": 45.047,
+   "metin": "Hatay'daki Belen Geçidi'nden çıkıyor ve ta"
+  },
+  {
+   "bas": 44.927,
+   "son": 47.241,
+   "metin": "güney Afrika'ya kadar iniyor."
+  },
+  {
+   "bas": 47.571,
+   "son": 50.639,
+   "metin": "Bir dahaki sefere gökyüzünde daire çizen"
+  },
+  {
+   "bas": 50.519,
+   "son": 53.145,
+   "metin": "leylekler gördüğünde dikkatle bak:"
+  },
+  {
+   "bas": 53.025,
+   "son": 56.241,
+   "metin": "görünmez havanın üzerinde sörf yapıyorlar."
+  }
+ ],
+ "toplam": 59.42,
+ "logo": "doku/logo.png",
+ "omni": true,
+ "en_fazla_klip": 1,
+ "ses": "Gemini Algieba"
+}
