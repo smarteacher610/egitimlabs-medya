@@ -1,0 +1,201 @@
+{
+ "sahneler": [
+  {
+   "tip": "stok",
+   "kanca": "A *language learner*",
+   "kanca_ust": 320,
+   "pixabay_id": "https://pixabay.com/videos/writing-quill-parchment-candle-107189/",
+   "bas": 0.15,
+   "son": 6.372,
+   "klip_id": "stok0",
+   "klip_kare": 202
+  },
+  {
+   "tip": "klip",
+   "en_carpici": true,
+   "etiket": "Manisa · 15th century",
+   "terim": "renowned · ünlü, tanınmış",
+   "klip": "Cinematic 15th-century Ottoman study room, warm candlelight. A boy of about twelve in a simple kaftan and small white turban, seen from behind and slightly to the side, face not visible, sits at a low wooden book stand with an open handwritten book. An elderly scholar in a long robe and large white turban sits beside him, gently pointing at the page. Slow dolly-in, dust in the light, calm and respectful atmosphere, no text, realistic",
+   "bas": 6.372,
+   "son": 14.433,
+   "temsili": true,
+   "klip_id": "1f1fb4fcfb1d1eba",
+   "klip_kare": 240
+  },
+  {
+   "tip": "stok",
+   "etiket": "Avnî",
+   "terim": "pen name · mahlas",
+   "pixabay_id": "https://pixabay.com/videos/writing-hand-dip-pen-ink-inkwell-107240/",
+   "bas": 14.433,
+   "son": 24.54,
+   "klip_id": "stok2",
+   "klip_kare": 179
+  },
+  {
+   "tip": "stok",
+   "etiket": "Topkapı Palace Library",
+   "terim": "manuscript · el yazması",
+   "pixabay_id": "https://pixabay.com/videos/antique-book-book-spine-library-113483/",
+   "bas": 24.54,
+   "son": 33.144,
+   "klip_id": "stok3",
+   "klip_kare": 273
+  },
+  {
+   "tip": "stok",
+   "terim": "multilingual · çok dilli",
+   "pixabay_id": "https://pixabay.com/videos/book-antique-book-page-turning-hand-99964/",
+   "bas": 33.144,
+   "son": 43.539,
+   "klip_id": "stok4",
+   "klip_kare": 327
+  },
+  {
+   "tip": "stok",
+   "kanca": "*Seven* or more?",
+   "kanca_ust": 330,
+   "terim": "account · kayıt, anlatım",
+   "pixabay_id": "https://pixabay.com/videos/africa-map-antique-vintage-29722/",
+   "bas": 43.539,
+   "son": 49.315,
+   "klip_id": "stok5",
+   "klip_kare": 188
+  },
+  {
+   "tip": "stok",
+   "etiket": "Gentile Bellini · 1480",
+   "terim": "learned · bilgili, âlim",
+   "resim_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg",
+   "atif": "Gentile Bellini, The Sultan Mehmet II (1480), public domain, Wikimedia Commons",
+   "bas": 49.315,
+   "son": 54.786,
+   "klip_id": "stok6",
+   "klip_kare": 179
+  },
+  {
+   "tip": "klip",
+   "klip": "Cinematic 15th-century Ottoman study room, warm candlelight. A boy of about twelve in a simple kaftan and small white turban, seen from behind and slightly to the side, face not visible, sits at a low wooden book stand with an open handwritten book. An elderly scholar in a long robe and large white turban sits beside him, gently pointing at the page. Slow dolly-in, dust in the light, calm and respectful atmosphere, no text, realistic",
+   "bas": 54.786,
+   "son": 60.477,
+   "temsili": true,
+   "klip_id": "1f1fb4fcfb1d1eba",
+   "klip_kare": 240
+  },
+  {
+   "tip": "kapanis",
+   "yazi": "Daha fazlası için takip et",
+   "tus": "Takip et",
+   "sure": 2.4,
+   "bas": 60.477,
+   "son": 62.877
+  }
+ ],
+ "altyazi": [
+  {
+   "bas": 0.2,
+   "son": 3.206,
+   "metin": "Herkes Fatih Sultan Mehmet'i tanır. Ama"
+  },
+  {
+   "bas": 3.086,
+   "son": 6.092,
+   "metin": "azı onu bir dil öğrencisi olarak bilir."
+  },
+  {
+   "bas": 6.422,
+   "son": 10.134,
+   "metin": "Manisa'da genç bir şehzadeyken Mehmed ünlü"
+  },
+  {
+   "bas": 10.014,
+   "son": 13.469,
+   "metin": "âlimlerden ders aldı: bir öğretmen, bir"
+  },
+  {
+   "bas": 13.349,
+   "son": 14.153,
+   "metin": "öğrenci."
+  },
+  {
+   "bas": 14.483,
+   "son": 18.41,
+   "metin": "Arapça ve Farsça ilmin ve şiirin diliydi."
+  },
+  {
+   "bas": 18.29,
+   "son": 22.217,
+   "metin": "İkisini de biliyordu; kendi şiirlerini de"
+  },
+  {
+   "bas": 22.097,
+   "son": 24.26,
+   "metin": "Avnî mahlasıyla yazdı."
+  },
+  {
+   "bas": 24.59,
+   "son": 27.271,
+   "metin": "Rumcaya da derin bir ilgi duydu. Saray"
+  },
+  {
+   "bas": 27.151,
+   "son": 30.101,
+   "metin": "kütüphanesinde Yunanca el yazmaları vardı;"
+  },
+  {
+   "bas": 29.981,
+   "son": 32.864,
+   "metin": "Homeros'un İlyada'sının bir nüshası bile."
+  },
+  {
+   "bas": 33.194,
+   "son": 37.117,
+   "metin": "Sarayında çok dilli bir dil kitabı bile"
+  },
+  {
+   "bas": 36.997,
+   "son": 41.212,
+   "metin": "hazırlandı: Farsça, Türkçe, Rumca, Latince"
+  },
+  {
+   "bas": 41.092,
+   "son": 43.259,
+   "metin": "ve Ermenice yan yana."
+  },
+  {
+   "bas": 43.589,
+   "son": 46.691,
+   "metin": "Peki kaç dil biliyordu? Birçok kaynak yedi"
+  },
+  {
+   "bas": 46.571,
+   "son": 49.035,
+   "metin": "ya da daha fazla olduğunu söyler."
+  },
+  {
+   "bas": 49.365,
+   "son": 52.105,
+   "metin": "Kesin olan bir şey var: döneminin en"
+  },
+  {
+   "bas": 51.985,
+   "son": 54.506,
+   "metin": "bilgili hükümdarlarından biriydi."
+  },
+  {
+   "bas": 54.836,
+   "son": 58.308,
+   "metin": "Ve her şey bir öğretmen ve bir öğrenciyle"
+  },
+  {
+   "bas": 58.188,
+   "son": 59.697,
+   "metin": "başladı: birebir."
+  }
+ ],
+ "toplam": 62.88,
+ "logo": "doku/logo.png",
+ "omni": true,
+ "en_fazla_klip": 2,
+ "ses": "Gemini Algieba"
+}
